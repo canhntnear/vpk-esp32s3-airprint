@@ -1,3 +1,16 @@
+# VPK AirPrint — ESP32-S3 All-in-One Wireless Print Server
+
+> [!NOTE]
+> **Bản tùy biến VPK AirPrint** phát triển từ `ngxson/esp32-usb-to-airprint` dành cho **ESP32-S3 N16R8** (16MB Flash + 8MB Octal PSRAM):
+> - **Wi-Fi AP mặc định:** `VPK AirPrint` (`http://192.168.4.1/#/settings`) — giữ nút `BOOT` 10 giây để reset Wi-Fi.
+> - **Tên miền nội bộ:** `http://mayinvpk.local` (tùy chỉnh Wi-Fi, tên AirPrint, hostname lưu NVS).
+> - **Chạy song song 2 chế độ in:** **AirPrint/Mopria** (port `631`) + **RAW TCP `9100` USB Passthrough** (in đa năng cho mọi máy in USB từ Windows/macOS).
+> - **Dò USB & Web OTA:** Dò `VID:PID` + IEEE 1284 Device ID, chọn ép driver tùy chỉnh, và nạp firmware `.bin` trực tiếp qua trình duyệt.
+> - **Tài liệu kỹ thuật chi tiết cho lập trình viên & AI:** xem [VPK_PROJECT_SPEC.md](./VPK_PROJECT_SPEC.md).
+> - **Tải sẵn file `.bin`:** xem mục [Releases](https://github.com/canhntnear/vpk-esp32s3-airprint/releases).
+
+---
+
 # Add AirPrint / AirScan support to your old printer, using just a cheap ESP32-S3
 
 > [!IMPORTANT]
